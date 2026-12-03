@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+"""Запускает консольную программу «Мини-дневник»."""
+
+from mini_diary.diary import run_cli
+
+if __name__ == "__main__":
+    run_cli()
