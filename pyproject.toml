@@ -13,12 +13,5 @@ authors = [{name = "Юлия Киташина"}]
 [project.scripts]
 mini-diary = "mini_diary.diary:run_cli"
 
-[project.optional-dependencies]
-test = ["pytest>=7"]
-
 [tool.setuptools.packages.find]
 where = ["src"]
-
-[tool.pytest.ini_options]
-pythonpath = ["src"]
-testpaths = ["tests"]
